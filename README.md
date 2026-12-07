@@ -1,4 +1,5 @@
 # Circuit Simulation
+Telecommuncation Networks Course Assignment.
 
 A Python simulation of **circuit-switched networking**: connections between endpoints reserve bandwidth on every link along their path, and new connections are refused when there is not enough capacity left.
 
